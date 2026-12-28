@@ -4,6 +4,14 @@ Welcome to my central portfolio repository. This portfolio contains end-to-end p
 
 ## 🚀 Portfolio Projects
 
+### 01 — Housing Price Prediction (separate repository)
+**Path:** [housing-price-prediction-ml](https://github.com/arpitpalcu/housing-price-prediction-ml)
+
+- **Goal:** Predict housing prices and evaluate held-out regression error.
+- **Techniques:** EDA, preprocessing pipelines, model comparison, Random Forest tuning, residual analysis.
+- **Reported test metrics:** MAE 2.076, RMSE 2.938, R² 0.878 (dataset-specific).
+
+
 > Project numbers below follow the repository folder names.
 
 ### 02 — Customer Segmentation & Revenue Intelligence
